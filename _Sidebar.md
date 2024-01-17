@@ -4,7 +4,7 @@
 
 ## Hardware 
 
-- [Frabrication](frabrication)
+- [Frabrication](Fabrication)
 - [User Guide](user-guide)
 
 ## Software
