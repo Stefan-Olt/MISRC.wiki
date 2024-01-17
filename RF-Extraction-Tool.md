@@ -1,27 +1,36 @@
 # MISRC Extract
 
-MISRC Extract is a simple tool to  the RF data streams.
 
-# Usage
-
-
-# MISRC extract
-
-Tool to de-interleave ADC channels and the AUX data from a raw `.bin` capture.
+MISRC Extract is a simple tool to de-interleave ADC channels and the AUX data from a raw `.bin` capture.
 
 
 ## Description
 
-The 2 ADC channels with 12-bit each and the 8-bit AUX data is interleaved into 32 bit words.
 
-This tool will deinterleave the data. For x86_64 (64 bit AMD and Intel processors)
+The MISRC captures with 2 ADC channels 12-bit and the 8-bit AUX data is interleaved into 32 bit words so you end up with a 32-bit .bin file.
+
+This tool deinterleaves that data. For x86_64 (64 bit AMD and Intel processors)
 
 There is handwritten assembly for higher performance using SSE instructions.
 
 
-## Building
+## Process
 
-### Linux, macOS, BSD etc.
+
+`capture.bin` --> `misrc_extract` --> `Channel_1.s16`, `Channel_2.s16`
+
+Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
+
+
+## Install
+
+
+### Windows
+
+[Windows Binary]()
+
+
+## Building Linux, macOS, BSD etc.
 
 
     mkdir build
@@ -31,16 +40,20 @@ There is handwritten assembly for higher performance using SSE instructions.
     make install
 
 
-### Windows
-
-*Comming Soon*
-
-
 ## Usage
 
 
-* Run tool without arguments to see options
+`-i` Input file (use '-' to read from stdin)]
+`-a` ADC A output file (use '-' to write on stdout)]
+`-b` ADC B output file (use '-' to write on stdout)]
+`-x` AUX output file (use '-' to write on stdout)]
 
+
+## Example 
+
+Inside the directory of capture run:
+
+    misrc_extract -i misrc_capture.bin -a channel_1.s16 -b channel_2.s16
 
 ## Version History
 
