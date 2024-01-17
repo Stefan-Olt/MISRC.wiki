@@ -44,8 +44,11 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 
 
 `-i` Input file (use '-' to read from stdin)]
+
 `-a` ADC A output file (use '-' to write on stdout)]
+
 `-b` ADC B output file (use '-' to write on stdout)]
+
 `-x` AUX output file (use '-' to write on stdout)]
 
 
