@@ -1,5 +1,6 @@
 ## Home 
 
+- [Home](home)
 
 ## Hardware 
 
