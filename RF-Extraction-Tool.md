@@ -27,11 +27,25 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 
 ### Windows
 
+
 [Windows Binary]()
 
 
-## Building Linux, macOS, BSD etc.
+# Linux & MacOS
 
+Download the repository
+
+    get clone https://github.com/Stefan-Olt/MISRC.git
+
+`nasm` Is required to build so ensure thats installed first with 
+
+    sudo apt install nasm
+
+Enter into the misrc extract folder 
+
+    cd MISRC/misrc_extract
+
+Then build the software 
 
     mkdir build
     cd build
@@ -53,6 +67,7 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 
 
 ## Example 
+
 
 Inside the directory of capture run:
 
