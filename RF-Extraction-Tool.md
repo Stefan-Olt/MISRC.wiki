@@ -31,15 +31,20 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 [Windows Binary]()
 
 
-# Linux & MacOS
+# Building
+
+## Build requirements
+
+### Linux
+Install the tools that are required to build `misrc_extract` using your packet manger (example for Debian, Ubuntu, Linux Mint):
+
+    sudo apt install build-essential cmake nasm git
+
+## Build process (Linux and macOS)
 
 Download the repository
 
-    get clone https://github.com/Stefan-Olt/MISRC.git
-
-`nasm` Is required to build so ensure thats installed first with 
-
-    sudo apt install nasm
+    git clone https://github.com/Stefan-Olt/MISRC.git
 
 Enter into the misrc extract folder 
 
