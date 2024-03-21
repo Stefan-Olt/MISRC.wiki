@@ -9,6 +9,7 @@ If your system does not have USB 3.0 you may want to pickup an USB 3.1 or 3.2 Ge
 # Hardware Dips 
 
 
+
 There is 10 dips or 2 pairs of 5 for each ADC channel & amplifier.
 
 
@@ -18,6 +19,8 @@ There is 10 dips or 2 pairs of 5 for each ADC channel & amplifier.
 
 This value is relative to the orientation of the label on each physical DIP switch i.e `ON` will always be at the top position of a DIP.
 
+> [!IMPORTANT]  
+> To capture CVBS RF Ensure SW101 DIP's 1 & 4 are set to ON - this enables AC coupling.
 
 ## Layout
 
@@ -83,6 +86,7 @@ Value 4 Sets Post-Termination
 
 `1` DC Coupling
 
+
 ----------
 
 DIP 2 (3 Pin)
@@ -142,3 +146,6 @@ There is 2 Gain DIPs for Negative/Positive, you want to mirror the values on bot
 | 1       | 5       | 1   | 0   | 1   |
 | 0       | 6       | 1   | 1   | 0   |
 | -1      | 7       | 1   | 1   | 1   |
+
+
+# Page End 
