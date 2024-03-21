@@ -3,15 +3,22 @@
 
 The MISRC is a 2 sided PCB with a dedicated sub-board the USB FX3 explorer an 2 board solution device,
 
+## Retail Selling 
+
+
+- [Buy a MISRC]()
+
 
 ## Pre-Fabrication
 
+
 Thanks to assembly services today you can have almost any PCB fabricated 
 
-[1 Click Ish]()
+- [1 Click Ish]()
 
 
 ## Manual 
+
 
 - [Gerber's]()
 - [Bill of Materials "BOM"]()
