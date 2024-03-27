@@ -1,7 +1,8 @@
 # Fabrication 
 
 
-The MISRC is a 2 sided PCB with a dedicated sub-board the USB FX3 explorer an 2 board solution device,
+The MISRC is a 2 sided PCB with a dedicated sub-board the USB FX3 explorer an 2 board solution device.
+
 
 ## Retail Selling 
 
@@ -17,11 +18,12 @@ Thanks to assembly services today you can have almost any PCB fabricated
 - [1 Click Ish]()
 
 
-## Manual 
+## PCB-Fabrication 
 
 
-- [Gerber's]()
-- [Bill of Materials "BOM"]()
+- [Gerber's]() (Specs of the bare PCB size ware to place traces/pads)
+- [Position/Centroid File]() (Ware to drill holes)
+- [Bill of Materials "BOM"]() (Required list of parts)
 
 
 ## Hand Soldering 
@@ -48,4 +50,4 @@ Or bare solder via place component hold down with tweezers solder 1 end.
 
 Step 4:
 
-You will want to populate 2.54mm header pins last, and BNCs last as these are the hardest to de-solder and headers easyest to melt.
+You will want to populate 2.54mm header pins last, and BNCs last as these are the hardest to de-solder and headers easiest to melt.

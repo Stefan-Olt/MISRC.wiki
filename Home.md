@@ -4,8 +4,10 @@ Inside this wiki and its pages, you will find information how how to fabricate t
 
 ## Index
 
+
 - Readme (Overview Info)
 - Fabrication
 - Firmware Flashing
+- MISRC Extract
 - User Guide
 

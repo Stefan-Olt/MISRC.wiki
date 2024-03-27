@@ -25,7 +25,7 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 ## Install
 
 
-Windows, Linux, MacOS Self-Contained Binarys [Download](https://github.com/Stefan-Olt/MISRC/releases)
+Windows, Linux, MacOS Self-Contained Binaries [Download Here](https://github.com/Stefan-Olt/MISRC/releases)
 
 
 # Building
