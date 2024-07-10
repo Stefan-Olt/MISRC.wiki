@@ -3,12 +3,28 @@
 
 Currently the MISRC uses [Sigrok](https://sigrok.org/wiki/).
 
-Simply download it [here](https://sigrok.org/wiki/Downloads#Binaries_and_distribution_packages) for Windows/MacOS/Linux.
+
+To setup you can use the pre-made binaries or build the software manually with the FX3 support. 
+
+
+# Binary Download
+
+- [sigrok-cli_build_v2.2.tar](https://mega.nz/file/w4FBBDDA#8iga2A5wlxOUA1JgNwLMvR2dJAUUZZTY67T_O5MguTs)
+- [sigrok_binary_mint21.3.tar](https://mega.nz/file/5hNzTCAZ#E0a9FGXn-ZO9osQAxlGuBqbeYOU7BEyl9_WaU0ADvC0)
+
+
+Install dependencies
+
+    install_dependencies.sh
+
+
+# Setup FX3 udev rules
+
 
 > [!NOTE]  
 > `sigrok-cli` will most likely terminate on the first call with the message that no device was found, it seems it does not rescan the USB bus after the firmware is live uploaded to the FX3 USB interface board, the second time it should work fine.
 
-To Capture use the cli command interface like so:
+To capture use the cli command interface like so:
 
     sigrok-cli --driver cypress-fx3 --output-format binary --config samplerate=40m --continuous --output-file MISRC_Capture.bin
 
