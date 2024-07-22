@@ -64,9 +64,9 @@ Value 2 & 3 (Mirrored 2 & 1) Sets Input Impedance
 
 | Input Impedance Ohm | Setting | 1   | 2   | 3   | 4   |
 | ------------------- | ------- | --- | --- | --- | --- |
-| 50   Ohm            | 10      |     | 1   | 1   |     |
+| 50   Ohm            | 10      |     | 1   | 0   |     |
 | 75   Ohm            | 00      |     | 0   | 0   |     |
-| 37.5 Ohm            | 10      |     | 1   | 0   |     |
+| 37.5 Ohm            | 10      |     | 0   | 1   |     |
 | 30   Ohm            | 11      |     | 1   | 1   |     |
 
 `75Ohm` Is standard for Video applications.
@@ -93,10 +93,10 @@ DIP 2 (3 Pin)
 
 | Input Impedance Ohm  | Setting | 1   | 2   | 3   |
 | -------------------- | ------- | --- | --- | --- |
-| 50   Ohm             | 10      | 1   | 1   | 0   |
+| 50   Ohm             | 10      | 1   | 0   | 0   |
 | 75   Ohm             | 00      | 0   | 0   | 0   |
 | 37.5 Ohm             | 10      | 0   | 1   | 0   |
-| 30   Ohm             | 11      | 0   | 1   | 1   |
+| 30   Ohm             | 11      | 1   | 1   | 1   |
 | Zero Adjust Static   | XX0     |     |     | 0   |
 | Zero Adjust Trim Pot | XX1     |     |     | 1   |
 
