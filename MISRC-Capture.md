@@ -26,8 +26,22 @@ You can save the RF stream in the following flavors
 # Usage
 
 
-- Run tools without arguments to see options
+Create a folder which you wish to capture inside of, open it inside terminal and then run `misrc_capture`
 
+Example RAW:
+
+    misrc_capture -a video_rf.s16 -b hifi_rf.s16
+
+Example with FLAC compression:
+    
+    misrc_capture -f -a video_rf.flac -b hifi_rf.flac 
+
+You can also define its directory path of each RF stream manually: 
+
+    misrc_capture -f -a /mnt/my_video_storrage/video_rf.flac -b ../../this/is/a/relative/path/hifi_rf.flac
+
+
+- Run tools without arguments to see options
 
 Usage:
 
