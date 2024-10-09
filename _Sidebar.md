@@ -7,9 +7,13 @@
 - [Fabrication](Fabrication)
 - [User Guide](user-guide)
 
-## Software
+## Firmware
 
 - [Firmware Guide](https://github.com/Stefan-Olt/MISRC/wiki/Firmware-Guide)
 - [USB Driver](drivers)
-- [Sigrok Capture](capture-software)
+
+## Software
+
+- [Sigrok Capture](Sigronk-Capture)
 - [MISRC Extract](MISRC-Extract)
+- [MIRSC Capture](MIRSC-Capture)

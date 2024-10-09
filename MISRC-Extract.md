@@ -33,13 +33,17 @@ Windows, Linux, MacOS Self-Contained Binaries [Download Here](https://github.com
 
 ## Build requirements
 
+
 ### Linux
+
 
 Install the tools that are required to build `misrc_extract` using your packet manger (example for Debian, Ubuntu, Linux Mint):
 
     sudo apt install build-essential cmake nasm git
 
+
 ## Build process (Linux and macOS)
+
 
 Download the repository
 
@@ -55,19 +59,23 @@ Then build the software
     cd build
     cmake ..
     make
-    make install
+    sudo make install
 
 
 ## Usage
 
 
-`-i` Input file (use '-' to read from stdin)]
+`-i` Input file (use '-' to read from stdin)
 
-`-a` ADC A output file (use '-' to write on stdout)]
+`-a` ADC A output file (use '-' to write on stdout)
 
-`-b` ADC B output file (use '-' to write on stdout)]
+`-b` ADC B output file (use '-' to write on stdout)
 
-`-x` AUX output file (use '-' to write on stdout)]
+`-x` AUX output file (use '-' to write on stdout)
+
+`-p` pad lower 4 bits of 16 bit output with 0 instead of upper 4
+
+`-s` input is captured as single channel (-b cannot be used)
 
 
 ## Example 

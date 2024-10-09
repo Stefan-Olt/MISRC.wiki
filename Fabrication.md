@@ -1,29 +1,17 @@
 # Fabrication 
 
 
-The MISRC is a 2 sided PCB with a dedicated sub-board the USB FX3 explorer an 2 board solution device.
+The MISRC is a 2 sided, 2 layer PCB with a dedicated set of headders for a data interface sub-board (either FX3 USB 3.0 dev board or Tang Nano 20k Currently)
 
 
-## Retail Selling 
+## Fabrication
 
 
-- [Buy a MISRC]()
+Thanks to assembly services today you can have almost any PCB fabricated!
 
-
-## Pre-Fabrication
-
-
-Thanks to assembly services today you can have almost any PCB fabricated 
-
-- [1 Click Ish]()
-
-
-## PCB-Fabrication 
-
-
-- [Gerber's]() (Specs of the bare PCB size ware to place traces/pads)
-- [Position/Centroid File]() (Ware to drill holes)
-- [Bill of Materials "BOM"]() (Required list of parts)
+- [Order a MISRC V1.5](https://www.pcbway.com/project/shareproject/MISRC_Multi_Input_Simultaneous_Raw_RF_Capture_Rev_1_0_998c1a4f.html)
+  
+Or you can alternativly manually order via the gerbers provided on the main repository.
 
 
 ## Hand Soldering 
@@ -46,8 +34,11 @@ Step 3:
 
 You can use solder paste if you have a solder stencil made or manually populate each pad.
 
-Or bare solder via place component hold down with tweezers solder 1 end.
+Or bare solder via coating the PCB with flux, with a clean and tinned tip populate 1 side of the pad then move the compoent with tweezers into the pad while melted via iron then simply flow a small amount of solder onto the outher pad.
 
 Step 4:
 
-You will want to populate 2.54mm header pins last, and BNCs last as these are the hardest to de-solder and headers easiest to melt.
+You will want to populate 2.54mm header pins last, and BNCs last as these are the hardest to de-solder and headers easiest to melt and very easy to damage pads without a de-soldering gun. 
+
+
+# Page End
