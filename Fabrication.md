@@ -1,7 +1,7 @@
 # Fabrication 
 
 
-The MISRC is a 2 sided, 2 layer PCB with a dedicated set of headders for a data interface sub-board (either FX3 USB 3.0 dev board or Tang Nano 20k Currently)
+The MISRC is a 2 sided, 2 layer PCB with a dedicated set of headers for a data interface sub-board (either FX3 USB 3.0 dev board or Tang Nano 20k Currently)
 
 
 ## Fabrication
@@ -11,7 +11,7 @@ Thanks to assembly services today you can have almost any PCB fabricated!
 
 - [Order a MISRC V1.5](https://www.pcbway.com/project/shareproject/MISRC_Multi_Input_Simultaneous_Raw_RF_Capture_Rev_1_0_998c1a4f.html)
   
-Or you can alternativly manually order via the gerbers provided on the main repository.
+Or you can alternatively manually order via the Gerber files provided on the main repository.
 
 
 ## Hand Soldering 
@@ -34,7 +34,7 @@ Step 3:
 
 You can use solder paste if you have a solder stencil made or manually populate each pad.
 
-Or bare solder via coating the PCB with flux, with a clean and tinned tip populate 1 side of the pad then move the compoent with tweezers into the pad while melted via iron then simply flow a small amount of solder onto the outher pad.
+Or bare solder via coating the PCB with flux, with a clean and tinned tip populate 1 side of the pad then move the component with tweezers into the pad while melted via iron then simply flow a small amount of solder onto the other pad.
 
 Step 4:
 
