@@ -1,0 +1,1 @@
+This project is licensed under the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html) v3 or later - see the LICENSE file included with downloads for details.
