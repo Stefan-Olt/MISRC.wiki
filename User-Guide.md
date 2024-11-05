@@ -22,6 +22,7 @@ This value is relative to the orientation of the label on each physical DIP swit
 > [!IMPORTANT]  
 > To capture CVBS RF Ensure SW101 DIP's 1 & 4 are set to ON - this enables AC coupling.
 
+
 ## Layout
 
 
