@@ -7,9 +7,9 @@ MISRC Extract is a simple tool to de-interleave ADC channels and the AUX data fr
 ## Description
 
 
-The MISRC captures with 2 ADC channels 12-bit and the 8-bit AUX data is interleaved into 32 bit words so you end up with a 32-bit .bin file.
+The MISRC captures with 2 ADC channels 12-bit and the 8-bit AUX data is interleaved into 32 bit words, so you end up with a 32-bit .bin file if no real-time extraction is used.
 
-This tool deinterleaves that data. For x86_64 (64 bit AMD and Intel processors)
+This tool de-interleaves that data For x86_64 (64-bit AMD and Intel processors).
 
 There is handwritten assembly for higher performance using SSE instructions.
 
@@ -25,16 +25,16 @@ Aux Data mode is not yet in use due to lack of sub-boards like audio etc.
 ## Install
 
 
-Windows, Linux, MacOS Self-Contained Binaries [Download Here](https://github.com/Stefan-Olt/MISRC/releases)
+Windows, Linux, MacOS Self-Contained Binaries [Download Here](https://github.com/Stefan-Olt/MISRC/releases).
 
 
-# Building
+# Manual Building
 
 
-## Build requirements
+<details closed>
 
-
-### Linux
+<summary>Linux Building</summary>
+<br>
 
 
 Install the tools that are required to build `misrc_extract` using your packet manger (example for Debian, Ubuntu, Linux Mint):
@@ -60,6 +60,8 @@ Then build the software
     cmake ..
     make
     sudo make install
+
+</details>
 
 
 ## Usage
@@ -95,3 +97,6 @@ Inside the directory of capture run:
 
 * 0.1
     * Initial Release
+
+
+# Page End
