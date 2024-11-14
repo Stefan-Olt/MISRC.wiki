@@ -5,15 +5,21 @@
 ## Hardware 
 
 - [Fabrication](Fabrication)
-- [User Guide](user-guide)
+- [User Guide](User-Guide)
 
 ## Firmware
 
-- [Firmware Guide](https://github.com/Stefan-Olt/MISRC/wiki/Firmware-Guide)
-- [USB Driver](drivers)
+- [Firmware Guide](Firmware-Guide)
 
 ## Software
 
-- [Sigrok Capture](Sigronk-Capture)
-- [MISRC Extract](MISRC-Extract)
 - [MIRSC Capture](MIRSC-Capture)
+- [MISRC Extract](MISRC-Extract)
+- [PCM Extract](PCM-Extract)
+
+## Decoders
+
+- [TAPE Decode](https://github.com/oyvindln/vhs-decode/wiki)
+- [CVBS (Composite) Decode](https://github.com/oyvindln/vhs-decode/wiki/CVBS-Composite-Decode)
+- [HiFi Decode](https://github.com/oyvindln/vhs-decode/wiki/HiFi-Decode)
+- [MUSE Decode](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
