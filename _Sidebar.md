@@ -19,7 +19,7 @@
 
 ## Decoders
 
-- [TAPE Decode](https://github.com/oyvindln/vhs-decode/wiki)
+- [VHS-Decode](https://github.com/oyvindln/vhs-decode/wiki)
 - [CVBS (Composite) Decode](https://github.com/oyvindln/vhs-decode/wiki/CVBS-Composite-Decode)
 - [HiFi Decode](https://github.com/oyvindln/vhs-decode/wiki/HiFi-Decode)
 - [MUSE Decode](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
