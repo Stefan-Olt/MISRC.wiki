@@ -13,6 +13,10 @@ Thanks to assembly services today you can have almost any PCB fabricated!
   
 Or you can alternatively manually order via the Gerber files provided on the main repository.
 
+> [!NOTE]
+> - The vias in the pads are there on purpose: 
+> - There is a bottom pad on the voltage regulator, for hand soldering the vias are necessary to solder that pad and it's for thermal reasons.
+
 
 ## Hand Soldering 
 
