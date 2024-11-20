@@ -8,6 +8,14 @@ A tool for extracting PCM encoded data from a bruteforce-sampled bitstream, prim
 > This tool is not yet integrated into the main repository but can be obtained from [here](https://github.com/namazso/pcm_extract).
 
 
+## PCM1802 Example
+
+
+[PCM1802 PCB](https://s.click.aliexpress.com/e/_DnDNSCj) & [Female DuPont Cable Ribbon](https://s.click.aliexpress.com/e/_DeAHCYd)
+
+<img src="assets/images/Hardware/PCM1802_Sony_ILCE-7RM3_2024.11.19_18.55.19.jpg" width="500" height="">
+
+
 ## Usage
 
 
