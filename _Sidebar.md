@@ -29,6 +29,6 @@
 - [Discord](https://discord.gg/pVVrrxd)
 - [Reddit](https://new.reddit.com/r/vhsdecode/)
 
-## Donations
+## Support The Project
 
 - [Donations](Donations)
