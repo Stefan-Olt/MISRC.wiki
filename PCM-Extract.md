@@ -13,7 +13,15 @@ A tool for extracting PCM encoded data from a bruteforce-sampled bitstream, prim
 
 [PCM1802 PCB](https://s.click.aliexpress.com/e/_DnDNSCj) & [Female DuPont Cable Ribbon](https://s.click.aliexpress.com/e/_DeAHCYd)
 
+For Clock/Ground [SMA Male to DuPont Female](https://s.click.aliexpress.com/e/_DdXeyHF).
+
 <img src="assets/images/Hardware/PCM1802_Sony_ILCE-7RM3_2024.11.19_18.55.19.jpg" width="500" height="">
+
+The PCM1802 basic ADC board outputs a `78125 Hz` / `24-bit` stream in PCM samples. 
+
+These are 3 data lines `BCK` / `DOUT` / `LRCK` which go to the FPGA directly. 
+
+There is also `GND` which is ground and `SCK` which is clock input, an 22pF cap in-line is required for the PCM1802 chip to have a stable clock signal due to higher load draw of the Tang Nano 20k.
 
 
 ## Usage
@@ -29,6 +37,12 @@ Provide the input on stdin, and the decoded audio is provided on stdout as signe
 misrc_extract -i test.bin -x - | pcm_extract 2 3 4 | ffmpeg -y -f s32le -ar 78125 -ac 2 -i - aux.flac 
 ```
 
+For a capture with current misrc_capture:
+
+````
+cat PCM1802-Audio.bin | pcm_extract 3 2 5 | ffmpeg -y -f s32le -ar 78125 -ac 2 -i - -ar 48000 MISRC_PCM1802_audio.wav
+````
+
 This assumes the following pin setup:
 
 - 0: BCK
@@ -38,6 +52,17 @@ This assumes the following pin setup:
 `misrc_extract` pads the bottom by default, so each pin number has to be offset by 2.
 
 Up to two PCM1802s can be connected to the aux bits, and you can extract their data individually by providing the correct pin numbers to pcm_extract.
+
+
+## Verifying setup
+
+
+If there is no PCM data in your AUX stream the .bin file will look like the left, if there is valid it will look like on the right.
+
+<img src="assets/images/Software/PCM-AUX-Vaild-NonValid-Data.png" width="800" height="">
+
+> [!TIP]
+> You can inspect your data files like this with any Hex editor tool (example above is just Hexedit on Linux)
 
 
 # Page End 
