@@ -13,7 +13,7 @@
 
 ## Software
 
-- [MIRSC Capture](MIRSC-Capture)
+- [MIRSC Capture](MISRC-Capture)
 - [MISRC Extract](MISRC-Extract)
 - [PCM Extract](PCM-Extract)
 
