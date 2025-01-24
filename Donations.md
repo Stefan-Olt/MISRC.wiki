@@ -1,7 +1,7 @@
 # Donations
 
 
-If you would like to donate to help the developent testing and fabrication optimisation for the MIRSC and outher developments for the projects.
+If you would like to donate to help the development testing and fabrication optimisation for the MIRSC and other developments for the projects.
 
 You can donate monthly or one time via [Ko-Fi](https://ko-fi.com/harrypm) or [PayPal](https://www.paypal.com/donate/?hosted_button_id=5LDFLEY5HZMLY).
 
