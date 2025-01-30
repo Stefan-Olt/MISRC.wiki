@@ -34,7 +34,7 @@ Select `PCB+Assembly`
 > [!CAUTION]
 > Configure options as listed below in the images/text. 
 
-<img src="assets/images/Fabrication/PCBway-Fab-Assembly.PNG" width="300" height="">
+<img src="assets/images/Fabrication/PCBway-Fab-Assembly.PNG" width="600" height="">
 
 - Turnkey
 - Single Pieces
@@ -43,13 +43,13 @@ Select `PCB+Assembly`
 - No
 - Yes 
 
-<img src="assets/images/Fabrication/PCBway-PCB-Fab.PNG" width="300" height="">
+<img src="assets/images/Fabrication/PCBway-PCB-Fab.PNG" width="600" height="">
 
-- Solder Mask - Blue
-- Silkscreen  - White
-- Surface finish - HSL with lead
-- Via Process - Plugged with Solder Mask
-- Remove Product No - Specify a location
+- Solder Mask - `Blue`
+- Silkscreen  - `White`
+- Surface finish - `HSL with lead` or `Immersion Gold ENIG` 
+- Via Process - `Plugged with Solder Mask`
+- Remove Product No - `Specify a location`
 
 
 ## Step 4
@@ -59,10 +59,12 @@ Select `PCB+Assembly`
 > Notice how "Components cost is 0.00 USD" this is due to parts always being quoted after the order is inspected for production. 
 
 <img src="assets/images/Fabrication/PCBway-MISRC-Fab-Order-Basket.PNG
-" width="400" height="">
-
+" width="466
 With any board order, you will have to manually confirm a few things via email after placing your order, the PCB is fabricated, parts cost is quoted then you can alter or proceed with population. 
 
+
+> [!NOTE]
+> Vias should be covered/filled with soldermask (tented vias) 
 
 > [!NOTE]
 > - The vias in the pads are there on purpose: 
@@ -70,6 +72,7 @@ With any board order, you will have to manually confirm a few things via email a
 
 
 ## Step 5
+
 
 Flash your Tang Nano 20k, then add it to your MISRC PCB. 
 
