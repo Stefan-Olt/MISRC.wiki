@@ -58,8 +58,8 @@ Select `PCB+Assembly`
 > [!CAUTION]
 > Notice how "Components cost is 0.00 USD" this is due to parts always being quoted after the order is inspected for production. 
 
-<img src="assets/images/Fabrication/PCBway-MISRC-Fab-Order-Basket.PNG
-" width="466
+<img src="assets/images/Fabrication/PCBway-MISRC-Fab-Order-Basket.PNG" width="466" height="">
+
 With any board order, you will have to manually confirm a few things via email after placing your order, the PCB is fabricated, parts cost is quoted then you can alter or proceed with population. 
 
 
