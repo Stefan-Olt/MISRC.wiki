@@ -3,14 +3,29 @@
 
 USB 3.0 - Ensure no other high bandwidth items such as card readers, capture cards, cameras etc are connected to the bus.
 
-If your system does not have USB 3.0 you may want to pickup an USB 3.1 or 3.2 Gen 2 card, or a ExpressCard to USB 3.0 adapter.
+If your system does not have USB 3.0 you may want to buy an USB 3.1 or 3.2 Gen 2 card, or a ExpressCard to USB 3.0 adaptor.
+
+
+## Basic use
+
+
+Connect power & data interface
+
+Confirm data is being set over YUV (open your MS21xx device inside OBS or FFplay etc)
+
+Connect an input signal, adjust your gain and DC offset pot until the terminal is no longer reading out a clipping samples warning.
+
+Do a test capture to ensure your basic config is working, then fine tune up or down your gain, however it's best to start with -1 dB or 0 dB gain, with 12-bits resolution you have a very high latitude for amplification range
+
+
+> [!IMPORTANT]  
+> To capture CVBS or Composite Baseband RF Ensure SW101 DIP's 1 & 4 are set to `0` these enable AC coupling.
 
 
 # Hardware Dips 
 
 
-
-There is 10 dips or 2 pairs of 5 for each ADC channel & amplifier.
+There are 10 dips or 2 pairs of 5 for each ADC channel & amplifier path.
 
 
 `1 = Up` 
@@ -18,9 +33,6 @@ There is 10 dips or 2 pairs of 5 for each ADC channel & amplifier.
 `0 = Down`
 
 This value is relative to the orientation of the label on each physical DIP switch i.e `ON` will always be at the top position of a DIP.
-
-> [!IMPORTANT]  
-> To capture CVBS RF Ensure SW101 DIP's 1 & 4 are set to ON - this enables AC coupling.
 
 
 ## Layout

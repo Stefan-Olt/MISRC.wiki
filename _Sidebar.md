@@ -4,7 +4,7 @@
 
 ## Hardware 
 
-- [Fabrication](Fabrication)
+- [Fabrication & How to Order](Fabrication)
 - [User Guide](User-Guide)
 
 ## Firmware
