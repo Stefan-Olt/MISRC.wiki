@@ -1,4 +1,4 @@
-## The Development of the MISRC 
+# The Development of the MISRC 
 
 
 Starting in 2023 as an attempt to make a middle ground future evolution platform begain in earnest to replace the existing Domesday Duplicator (DdD) and CX Card based Clockgen workflow. Aimed at USB 3.0 use, the MISRC has gone through several revisions of hardware and software iteration updates and changes over the last couple of years, funded and tested entirely by community members it's a slow cycle but one that makes major improvements on every change.
@@ -6,8 +6,10 @@ Starting in 2023 as an attempt to make a middle ground future evolution platform
 Formerly called `adc_usb3` and or nicknamed `SMIRF` - Simultaneous Multi Input RF Capture. - [DD86 Discord History Notes](https://discord.com/channels/665557267189334046/676084498097766451/1176979162536366111) the final working name ended up as MISRC - Multiple Input Simultaneous RF Capture. 
 
 
-## Visual History
+# Visual History
 
+
+## Production Versions
 
 | Revision        | Image                                                                                                                 | Notes                                                                                                |
 | --------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -17,15 +19,18 @@ Formerly called `adc_usb3` and or nicknamed `SMIRF` - Simultaneous Multi Input R
 | 1.5a            | <img src="assets/images/Hardware/Sony_ILCE-7RM3_2024.10.21_03.14.08-Small.png" width="500" height="">                 | PCB routing updated, bigger crystal package for driving audio, SMA changed to generic -  (Feb 2025)  |
 | 2.0             | Not yet confirmed                                                                                                     | 4 layer PCB, redesigned board, intergrated 2x PCM1802 with 4x RCA inputs for audio (Mar 2025)        |
 
-> Image Credit, 1.0 Stefan O, 1.5 Harry Munday, 2.0 Peppi001, 2.1 dhw
+> Image Credit, 1.0 Stefan O, 1.5 Harry Munday
 
 
 ## Development Prototypes (not in production)
+
 
 | Revision        | Image                                                                                                                 | Notes                                                                                                |
 | --------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
 | 2.0             | <img src="assets/images/Hardware/MISRC_v2.0_Frontside_27.04.2024.jpeg" width="500" height="">                         | Added 1x PCM1802 and 2x RCA for L/R audio inputs DIPs modifyed.                                      |
 | 2.1             | <img src="assets/images/Hardware/MISRC_v2.1_Topside_2024_07_09_at_22.23.07.png" width="500" height="">                | Added 2x PCM1802 and 4x RCA for duel L/R audio inputs, DIPS restored to orignal to confrom PCB size. |
+
+> Image Credit, 2.0 Peppi001, 2.1 dhw
 
 
 ## The Data 
