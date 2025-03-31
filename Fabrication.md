@@ -5,9 +5,11 @@ The MISRC is a 2 sided, 2 layer PCB with a dedicated set of headers for a data i
 
 Thanks to assembly services today you can have almost any PCB fabricated!
 
+`Total Cost: 250-330USD`(Relative to region & shipping)
+
+
 > [!TIP]  
 >`Right-click --> open in new tab` to view full image files.
-
 
 
 ## Step 1
