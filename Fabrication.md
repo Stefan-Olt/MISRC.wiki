@@ -1,16 +1,13 @@
 # Fabrication 
 
 
-The MISRC is a 2 sided, 2 layer PCB 
-
-All components are SMD, excluding BNC, SMA, 2.54mm Headders, and 7 Electrolytic capacitors.
-
-The 2.54mm headers for a data interface sub-board (either FX3 USB 3.0 dev board or Tang Nano 20k Currently)
+The MISRC is a 2 sided, 2 layer PCB with a dedicated set of headers for a data interface sub-board (either FX3 USB 3.0 dev board or Tang Nano 20k Currently)
 
 Thanks to assembly services today you can have almost any PCB fabricated!
 
 > [!TIP]  
 >`Right-click --> open in new tab` to view full image files.
+
 
 
 ## Step 1
@@ -62,22 +59,17 @@ Select `PCB+Assembly`
 > [!CAUTION]
 > Notice how "Components cost is 0.00 USD" this is due to parts always being quoted after the order is inspected for production. 
 
-<img src="assets/images/Fabrication/PCBway-MISRC-Fab-Order-Basket.PNG
-" width="466" height="">
+<img src="assets/images/Fabrication/PCBway-MISRC-Fab-Order-Basket.PNG" width="466" height="">
 
 With any board order, you will have to manually confirm a few things via email after placing your order, the PCB is fabricated, parts cost is quoted then you can alter or proceed with population. 
 
 
-
-Special plugged vias are usually expensive and not needed. The terms are not universally used the same way at all PCB fabs.
-
-
-> [!CAUTION]
-> - The vias (overall) should just be covered/filled with soldermask (tented vias).
-> - The vias (in pads) should just be not filled or plugged via resin. (the cheapest option)
+> [!NOTE]
+> Vias should be covered/filled with soldermask (tented vias) 
 
 > [!NOTE]
-> The vias in the pads are there on purpose, there is a bottom pad on the voltage regulator, for hand soldering the vias are necessary to solder that pad, it's there for thermal reasons.
+> - The vias in the pads are there on purpose: 
+> - There is a bottom pad on the voltage regulator, for hand soldering the vias are necessary to solder that pad, it's there for thermal reasons.
 
 
 ## Step 5
@@ -88,9 +80,6 @@ Flash your Tang Nano 20k, then add it to your MISRC PCB.
 
 ## Hand Soldering 
 
-
-> [!NOTE]
-> Ignore this segment if you want to order it from a fab or offical vendor. 
 
 (Note add 1-2-3 step images)
 
