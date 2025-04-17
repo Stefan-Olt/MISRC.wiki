@@ -22,13 +22,15 @@ This data is then captured with MS2130 or MS2131 based cards.
 
 You can save the RF stream in the following flavors
 
-- 32-bit raw feed to file 
-- 16-bit .s16 upacked data to file
-- 16-bit .flac compressed data to file
+- 32-bit .bin raw feed to file 
+- 16-bit .s16 raw upacked data to file
+- 16-bit .flac lossless compressed data to file
+
+> [!NOTE]  
+> Samples are scaled 16-bit, RF ADC data is actually 12-bit.
 
 
-# Install
-
+# Linux Installation
 
 Tested and built on Linux Mint 21.03 and 22 / Ubuntu 22.04
 
@@ -76,11 +78,15 @@ Example RAW:
 
 Example with FLAC compression:
     
-    misrc_capture -f -a video_rf.flac -b hifi_rf.flac 
+    misrc_capture -p -f -a video_rf.flac -b hifi_rf.flac 
+
+Example with AUX pins capture ([PCM1802 audio example](https://github.com/Stefan-Olt/MISRC/wiki/PCM-Extract))
+
+    misrc_capture -p -f -a video_rf.flac -b hifi_rf.flac -x pcm1802.bin
 
 You can also define its directory path of each RF stream manually: 
 
-    misrc_capture -f -a /mnt/my_video_storrage/video_rf.flac -b ../../this/is/a/relative/path/hifi_rf.flac
+    misrc_capture -p -f -a /mnt/my_video_storrage/video_rf.flac -b ../../this/is/a/relative/path/hifi_rf.flac
 
 
 - Run tools without arguments to see options
