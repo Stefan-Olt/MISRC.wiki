@@ -8,7 +8,7 @@ Thanks to assembly services today you can have almost any PCB fabricated!
 `Total Cost: 250-330USD`(Relative to region & shipping)
 
 > [!TIP]  
-> You can also direcly order pre-made MISRC V1.5a boards [here](https://ko-fi.com/s/a3abe4007e) which can be drastically cheeper for USA orders.
+> You can also directly order pre-made MISRC V1.5a boards [here](https://ko-fi.com/s/a3abe4007e) which can be drastically cheeper for USA orders.
 
 > [!TIP]  
 >`Right-click --> open in new tab` to view full image files.
