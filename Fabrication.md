@@ -7,6 +7,8 @@ Thanks to assembly services today you can have almost any PCB fabricated!
 
 `Total Cost: 250-330USD`(Relative to region & shipping)
 
+> [!TIP]  
+> You can also directly order pre-made MISRC V1.5a boards [here](https://ko-fi.com/s/a3abe4007e) which can be drastically cheeper for USA orders.
 
 > [!TIP]  
 >`Right-click --> open in new tab` to view full image files.
@@ -66,15 +68,20 @@ Select `PCB+Assembly`
 With any board order, you will have to manually confirm a few things via email after placing your order, the PCB is fabricated, parts cost is quoted then you can alter or proceed with population. 
 
 
-> [!NOTE]
-> Vias should be covered/filled with soldermask (tented vias) 
+## Step 5
+
+
+You will most likely see a confirmation email about vias in the pads.
+
+- The vias (overall) should just be covered/filled with soldermask (tented vias).
+- The vias (in pads) should just be not filled or plugged via resin. (the cheapest option)
 
 > [!NOTE]
 > - The vias in the pads are there on purpose: 
 > - There is a bottom pad on the voltage regulator, for hand soldering the vias are necessary to solder that pad, it's there for thermal reasons.
 
 
-## Step 5
+## Step 6
 
 
 Flash your Tang Nano 20k, then add it to your MISRC PCB. 
