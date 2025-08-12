@@ -19,10 +19,13 @@ Do a test capture to ensure your basic config is working, then fine tune up or d
 
 
 > [!IMPORTANT]  
-> To capture CVBS or Composite Baseband RF Ensure SW101 DIP's 1 & 4 are set to `0` these enable AC coupling.
+> To capture CVBS or Composite Baseband RF Ensure SW101 DIP's 1 & 4 are set to `0` these enable AC coupling, your DC offset will have to be tightly calibrated also.
 
 
-# Hardware Dips 
+# MISRC V1.5 / V1.5a
+
+
+## Hardware Dips 
 
 
 There are 10 dips or 2 pairs of 5 for each ADC channel & amplifier path.
@@ -82,7 +85,7 @@ Value 2 & 3 (Mirrored 2 & 1) Sets Input Impedance
 | 37.5 Ohm            | 10      |     | 0   | 1   |     |
 | 30   Ohm            | 11      |     | 1   | 1   |     |
 
-`75Ohm` Is standard for Video applications.
+`75Ohm` Is standard for Video applications. (also stock for [ADA4857 Amplifyers](https://github.com/oyvindln/vhs-decode/wiki/Amplifier-Setup-Guide))
 
 `50Ohm` Is standard for RF applications
 
@@ -110,11 +113,11 @@ DIP 2 (3 Pin)
 | 75   Ohm             | 00      | 0   | 0   | 0   |
 | 37.5 Ohm             | 10      | 0   | 1   | 0   |
 | 30   Ohm             | 11      | 1   | 1   | 1   |
-| Zero Adjust Static   | XX0     |     |     | 0   |
-| Zero Adjust Trim Pot | XX1     |     |     | 1   |
+| Zero Adjust Static   | XX0     |     |     | 1   |
+| Zero Adjust Trim Pot | XX1     |     |     | 0   |
 
  
-When value 3 of the 3 Pin DIP is in the `1` position the value can be adjusted with the trim pot marked `zero adjust`.
+When value 3 of the 3 Pin DIP is in the `0` position the value can be adjusted with the trim pot marked `zero adjust` next to the input BNC.
 
 
 ## Input Range & Format
@@ -141,11 +144,11 @@ This DIP assigns input range, and to used Signed or Unsigned sampling
 
 DIP 3 & 4 (3 Pin)
 
-There is 2 input stages and 2 operational amplifiers.
+There are 2 input stages and 2 operational amplifiers.
 
 This is controlled by the DIP switches.
 
-There is 2 Gain DIPs for Negative/Positive, you want to mirror the values on both for standard use.
+There is 2 Gain DIPs for Negative/Positive bias, you want to mirror the values on both + / - dips for standard use.
 
 **Silkscreen Label Based Positions**
 
