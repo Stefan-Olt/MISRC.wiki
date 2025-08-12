@@ -1,9 +1,9 @@
 # User Guide 
 
 
-USB 3.0 - Ensure no other high bandwidth items such as card readers, capture cards, cameras etc are connected to the bus.
+USB 3.0 - Ensure no other high bandwidth items such as card readers, capture cards, cameras etc. are connected to the bus.
 
-If your system does not have USB 3.0 you may want to buy an USB 3.1 or 3.2 Gen 2 card, or a ExpressCard to USB 3.0 adaptor.
+If your system does not have USB 3.0 (or newer) you may want to buy a USB 3.1 or 3.2 Gen 2 card, or a ExpressCard to USB 3.0 adaptor. 
 
 
 ## Basic use
@@ -11,9 +11,11 @@ If your system does not have USB 3.0 you may want to buy an USB 3.1 or 3.2 Gen 2
 
 Connect power & data interface
 
-Confirm data is being set over YUV (open your MS21xx device inside OBS or FFplay etc)
+To confirm data is being set over YUV, open your MS21xx device inside OBS or FFplay etc, or run `misrc_capture` directly.
 
-Connect an input signal, adjust your gain and DC offset pot until the terminal is no longer reading out a clipping samples warning.
+Connect an input signal, adjust your gain and DC offset pot(s) until the terminal is no longer reading out a clipping samples warning.
+
+
 
 Do a test capture to ensure your basic config is working, then fine tune up or down your gain, however it's best to start with -1 dB or 0 dB gain, with 12-bits resolution you have a very high latitude for amplification range
 
