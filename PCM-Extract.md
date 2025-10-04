@@ -11,6 +11,9 @@ A tool for extracting PCM encoded data from a bruteforce-sampled bitstream, prim
 ## PCM1802 Example
 
 
+> [!WARNING]
+> Reliable audio capture is rare due to clock output power and distance of cabling is a major issue factor, V2.x type MISRC boards have PCM1802 audio ADCs integrated and are much more reliable if baseband audio is a core requirement. 
+
 [PCM1802 PCB](https://s.click.aliexpress.com/e/_DnDNSCj) & [Female DuPont Cable Ribbon](https://s.click.aliexpress.com/e/_DeAHCYd)
 
 For Clock/Ground [SMA Male to DuPont Female](https://s.click.aliexpress.com/e/_DdXeyHF).
