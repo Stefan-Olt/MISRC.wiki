@@ -2,7 +2,7 @@ This is the MISRC Wiki written and maintained by [Harry Munday](https://github.c
 
 Inside this wiki and its pages, you will find information such as:
 
-- How to fabricate or have the MISRC board fabricated.
+- How to fabricate or direct order a MISRC board.
 - How to flash firmware.
 - How to capture RF & adjust for different signals.
 
@@ -11,7 +11,7 @@ Inside this wiki and its pages, you will find information such as:
 
 
 - [README](https://github.com/Stefan-Olt/MISRC?tab=readme-ov-file#misrc---multi-input-simultaneous-raw-rf-capture)
-- [Hardware Fabrication](Fabrication)
+- [Hardware Fabrication & Ordering](Fabrication)
 - [Firmware Flashing](Firmware-Guide)
 - [User Guide](User-Guide)
 - [Donations](Donations)

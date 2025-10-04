@@ -82,10 +82,10 @@ Value 2 & 3 (Mirrored 2 & 1) Sets Input Impedance
 
 | Input Impedance Ohm | Setting | 1   | 2   | 3   | 4   |
 | ------------------- | ------- | --- | --- | --- | --- |
-| 50   Ohm            | 10      |     | 1   | 0   |     |
+| 50   Ohm            | 01      |     | 0   | 1   |     |
 | 75   Ohm            | 00      |     | 0   | 0   |     |
 | 37.5 Ohm            | 10      |     | 0   | 1   |     |
-| 30   Ohm            | 11      |     | 1   | 1   |     |
+| 30   Ohm            | 11      |     | 1   | 0   |     |
 
 `75Ohm` Is standard for Video applications. (also stock for [ADA4857 Amplifyers](https://github.com/oyvindln/vhs-decode/wiki/Amplifier-Setup-Guide))
 
