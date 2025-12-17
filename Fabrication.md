@@ -52,7 +52,7 @@ Select `PCB+Assembly`
 
 - Solder Mask - `Blue`
 - Silkscreen  - `White`
-- Surface finish - `HSL with lead` or `Immersion Gold ENIG` 
+- Surface finish - `HSL lead free` or `Immersion Gold ENIG` 
 - Via Process - `Plugged with Solder Mask`
 - Remove Product No - `Specify a location`
 
@@ -89,11 +89,13 @@ Flash your Tang Nano 20k, then add it to your MISRC PCB.
 
 ## Hand Soldering 
 
+> [!CAUTION]
+> Hand soldering this board is not for beginners in soldering! If you haven't done any SMD soldering before with similar sized parts, it is recommended that you try an easier (and cheaper) project first! 
 
 (Note add 1-2-3 step images)
 
 
-As the board is built around `0805` standard size parts most people with a steady handy can hand solder these parts with a Bevel tip and a pair of tweezers.
+As the board is built around `0603` standard size parts most people with a steady handy can hand solder these parts with a Bevel tip and a pair of tweezers.
 
 Step 1: 
 
@@ -101,7 +103,7 @@ Clean your PCB with 99.9% IPA, this cleans any surface contaminate off.
 
 Step 2:
 
-Prepare your Flux, Solder 60/40 & Components
+Prepare your Flux, Solder & Components
 
 Step 3:
 
