@@ -13,6 +13,7 @@
 
 ## Software
 
+- [MISRC GUI](https://github.com/harrypm/MISRC-GUI#misrc-gui)
 - [MIRSC Capture](MISRC-Capture)
 - [MISRC Extract](MISRC-Extract)
 - [PCM Extract](PCM-Extract)
